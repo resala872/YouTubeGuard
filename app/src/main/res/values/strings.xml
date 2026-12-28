@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">YouTube Guard</string>
+    <string name="accessibility_service_description">يراقب قنوات اليوتيوب المفتوحة، ويحظر القنوات غير المعتمدة تلقائياً، ويسجل تقرير الـ 24 ساعة.</string>
+</resources>
